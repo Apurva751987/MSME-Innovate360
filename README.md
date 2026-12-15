@@ -1,14 +1,16 @@
-# MSME Innovate360
+﻿# MSME Innovate360
 
 **Explainable innovation readiness assessment and improvement planning for small and medium enterprises**
 
-!\[Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
-!\[Version 0.1.1](https://img.shields.io/badge/version-0.1.1-blue)
-!\[Research prototype](https://img.shields.io/badge/status-research%20prototype-orange)
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
+![Version 0.1.1](https://img.shields.io/badge/version-0.1.1-blue)
+![Research prototype](https://img.shields.io/badge/status-research%20prototype-orange)
 
 MSME Innovate360 integrates an original 24-criterion, eight-dimension capability instrument with deterministic multi-criteria scoring, local NLP evidence retrieval, scenario sensitivity analysis and a structured improvement roadmap. It is intended for facilitated self-assessment and exploratory management research, especially in resource-constrained Indian enterprises.
 
-**Status:** Functional research prototype with 41/41 passing unit and API tests, successful local Windows and GitHub Actions browser smoke testing, and a verified Docker image build. Not externally validated, independently audited, certified, or demonstrated to improve business performance. Supervised, non-consequential pilot use is recommended until field and security validation are completed.                                                               Quick start
+**Status:** Functional research prototype with 41/41 passing unit and API tests, successful local Windows and GitHub Actions browser smoke testing, and a verified Docker image build. Not externally validated, independently audited, certified, or demonstrated to improve business performance. Supervised, non-consequential pilot use is recommended until field and security validation are completed.
+
+## Quick start
 
 Requires Python 3.12. No external AI API, API key, database or proprietary dataset.
 
@@ -16,7 +18,7 @@ Requires Python 3.12. No external AI API, API key, database or proprietary datas
 python -m venv .venv
 # Linux/macOS
 source .venv/bin/activate
-# Windows PowerShell alternative: .venv\\\\Scripts\\\\Activate.ps1
+# Windows PowerShell alternative: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python -m uvicorn innovate360.app:app --host 127.0.0.1 --port 8000 --no-access-log
 ```
@@ -35,7 +37,7 @@ The Docker image was successfully built through GitHub Actions. Container runtim
 ## What it does
 
 * Eight dimensions: strategy and leadership, innovation process, customer and market, digital and data, operations and quality, people and capabilities, resources and finance, risk and sustainability.
-* Twenty-four original, criterion-specific 0–4 maturity anchors; an explicit unknown rating distinct from zero.
+* Twenty-four original, criterion-specific 0â€“4 maturity anchors; an explicit unknown rating distinct from zero.
 * Equal-weight baseline and two alternative strategic weight profiles.
 * Observed-data readiness estimate, rating coverage, reviewer-confirmed coverage, missing-data bounds and unreviewed-data bounds.
 * Local TF-IDF vectorization and cosine similarity suggest criteria relevant to evidence excerpts. **Retrieval does not assign ratings, determine truth, or validate documentation.**
@@ -52,7 +54,7 @@ The instrument draws inspiration from the OECD/Eurostat Oslo Manual, European Di
 
 ```bash
 python -m pip install -r requirements-dev.txt
-python -m innovate360 examples/synthetic\\\_assessment.json --output example-report.json
+python -m innovate360 examples/synthetic_assessment.json --output example-report.json
 python -m unittest discover -s tests -v
 python -m tests.evaluate
 ```
@@ -71,18 +73,18 @@ These deliberately authored diagnostic examples use vocabulary close to the inst
 
 ## Automated browser validation
 
-On 15 December 2026, the local project operator reported a successful Playwright 1.66.0 / Chromium run on Windows PowerShell 5.1 with Python 3.12.10, after correcting an initial mobile horizontal-overflow failure. The original assertion and test script were retained. The run covered desktop (1440 × 1000), mobile (390 × 844), all 24 criteria, the synthetic example (41.3/100 and 95.8% coverage), evidence matching, JSON download, stale-result prevention, recalculation and absence of uncaught page errors. See [browser test evidence](docs/BROWSER_VALIDATION.md).
+On 15 December 2026, the local project operator reported a successful Playwright 1.66.0 / Chromium run on Windows PowerShell 5.1 with Python 3.12.10, after correcting an initial mobile horizontal-overflow failure. The original assertion and test script were retained. The run covered desktop (1440 Ã— 1000), mobile (390 Ã— 844), all 24 criteria, the synthetic example (41.3/100 and 95.8% coverage), evidence matching, JSON download, stale-result prevention, recalculation and absence of uncaught page errors. See [browser test evidence](docs/BROWSER_VALIDATION.md).
 
 To reproduce on Windows, keep the Uvicorn server running in one terminal and run the following in a second terminal from the project root:
 
 ```powershell
 py -3.12 -m pip install playwright
 py -3.12 -m playwright install chromium
-$env:I360\\\_TEST\\\_URL="http://127.0.0.1:8000"
-py -3.12 tests/browser\\\_smoke.py
+$env:I360_TEST_URL="http://127.0.0.1:8000"
+py -3.12 tests/browser_smoke.py
 ```
 
-The script generates `docs/dashboard.png`, `docs/example-report.png`, and `docs/mobile.png` using fictional data. The success message confirms the tested workflow, not cross-browser coverage, accessibility, performance, security or field validity.Version 0.1.1 successfully passed repeat browser smoke testing on Windows and GitHub Actions, confirming the responsive interface and defined application workflows.
+The script generates `docs/dashboard.png`, `docs/example-report.png`, and `docs/mobile.png` using fictional data. The success message confirms the tested workflow, not cross-browser coverage, accessibility, performance, security or field validity. Version 0.1.1 successfully passed repeat browser smoke testing on Windows and GitHub Actions, confirming the responsive interface and defined application workflows.
 
 ## Research materials
 
@@ -103,9 +105,9 @@ Interactive OpenAPI documentation is available at `/docs` on the running server.
 Example:
 
 ```bash
-curl -X POST http://127.0.0.1:8000/api/assess \\\\
-  -H 'Content-Type: application/json' \\\\
-  --data-binary @examples/synthetic\\\_assessment.json
+curl -X POST http://127.0.0.1:8000/api/assess \
+  -H 'Content-Type: application/json' \
+  --data-binary @examples/synthetic_assessment.json
 ```
 
 Unknown and incomplete ratings are accepted; the overall estimate is withheld below documented coverage requirements. See `examples/` for exact input and output schema examples.
@@ -128,7 +130,7 @@ Contributions welcome: independent anonymized pilot evidence, better reviewer ag
 
 
 
-\## Release validation
+## Release validation
 
 
 
@@ -138,17 +140,18 @@ automated verification on 15 December 2026.
 
 
 
-\- Windows local testing: 41/41 tests passed
+- Windows local testing: 41/41 tests passed
 
-\- GitHub Actions CI: Passed
+- GitHub Actions CI: Passed
 
-\- Synthetic research evaluation: Passed
+- Synthetic research evaluation: Passed
 
-\- Docker image build: Passed
+- Docker image build: Passed
 
-\- Automated Chromium browser smoke testing: Passed
+- Automated Chromium browser smoke testing: Passed
 
-\- Desktop and mobile screenshots: Generated
+- Desktop and mobile screenshots: Generated
 
-\- Empirical MSME field validation: Pending
+- Empirical MSME field validation: Pending
+
 
