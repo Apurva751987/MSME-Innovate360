@@ -4,6 +4,7 @@
 
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
 ![Version 0.1.1](https://img.shields.io/badge/version-0.1.1-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25237581.svg)](https://doi.org/10.5281/zenodo.25237581)
 ![Research prototype](https://img.shields.io/badge/status-research%20prototype-orange)
 
 MSME Innovate360 integrates an original 24-criterion, eight-dimension capability instrument with deterministic multi-criteria scoring, local NLP evidence retrieval, scenario sensitivity analysis and a structured improvement roadmap. It is intended for facilitated self-assessment and exploratory management research, especially in resource-constrained Indian enterprises.
@@ -153,5 +154,6 @@ automated verification on 15 December 2026.
 - Desktop and mobile screenshots: Generated
 
 - Empirical MSME field validation: Pending
+
 
 
