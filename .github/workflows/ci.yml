@@ -1,0 +1,28 @@
+name: Test and build
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m tests.evaluate
+      - run: docker build -t innovate360:ci .
+      - run: pip install playwright
+      - run: playwright install --with-deps chromium
+      - name: Browser smoke test
+        run: |
+          python -m uvicorn innovate360.app:app --host 127.0.0.1 --port 8765 --no-access-log &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:8765/health && break
+            sleep 1
+          done
+          python tests/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-dashboard-screenshots
+          path: docs/*.png

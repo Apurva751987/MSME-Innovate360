@@ -1,0 +1,515 @@
+{
+  "framework_version": "I360-0.1",
+  "input_digest": "7d68bb24f455975ef4901f5beaa9509f49e23129d55aa5d059f38d20c796ff76",
+  "enterprise": "SYNTHETIC - Sunrise Components",
+  "synthetic": true,
+  "scenario": "balanced",
+  "assessment": {
+    "score": 41.3,
+    "band": "Emerging",
+    "coverage": 95.8,
+    "reviewer_confirmed_coverage": 33.3,
+    "missing_rating_bounds": [
+      39.6,
+      43.8
+    ],
+    "unverified_or_missing_bounds": [
+      18.8,
+      85.4
+    ],
+    "dimensions": [
+      {
+        "id": "leadership",
+        "label": "Strategy & leadership",
+        "score": 41.7,
+        "band": "Emerging",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "innovation",
+        "label": "Innovation process",
+        "score": 33.3,
+        "band": "Emerging",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "customer",
+        "label": "Customer & market",
+        "score": 58.3,
+        "band": "Structured",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "digital",
+        "label": "Digital & data",
+        "score": 25.0,
+        "band": "Emerging",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "operations",
+        "label": "Operations & quality",
+        "score": 58.3,
+        "band": "Structured",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "people",
+        "label": "People & capabilities",
+        "score": 33.3,
+        "band": "Emerging",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "finance",
+        "label": "Resources & finance",
+        "score": 41.7,
+        "band": "Emerging",
+        "answered": 3,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      },
+      {
+        "id": "resilience",
+        "label": "Risk & sustainability",
+        "score": 37.5,
+        "band": "Emerging",
+        "answered": 2,
+        "reviewed": 1,
+        "total": 3,
+        "weight": 0.125
+      }
+    ],
+    "priorities": [
+      {
+        "id": "D3",
+        "dimension": "Digital & data",
+        "title": "Automation and AI governance",
+        "rating": 0,
+        "priority": 4.1667,
+        "action": "Document one low-risk use case, baseline, evaluation metric and human approval step.",
+        "kpi": "Use cases with evaluation and human approval",
+        "owner": "IT / leadership",
+        "effort": "Medium",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "D2",
+        "dimension": "Digital & data",
+        "title": "Data quality and analytics",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Assign data owners and add completeness and reconciliation checks to one KPI report.",
+        "kpi": "Records passing data quality checks",
+        "owner": "Data owner",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "F2",
+        "dimension": "Resources & finance",
+        "title": "Investment evaluation",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Prepare a simple cost-benefit model with downside and upside assumptions.",
+        "kpi": "Investments with reviewed business case",
+        "owner": "Finance",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "I2",
+        "dimension": "Innovation process",
+        "title": "Experimentation",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Run a bounded experiment with measurable acceptance criteria and record the learning.",
+        "kpi": "Experiments with pre-defined success criteria",
+        "owner": "Product / process lead",
+        "effort": "Medium",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "I3",
+        "dimension": "Innovation process",
+        "title": "Commercialization readiness",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Define a launch readiness checklist covering feasibility, costs, quality and customer acceptance.",
+        "kpi": "Launch gates with supporting evidence",
+        "owner": "Product lead",
+        "effort": "Medium",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "L3",
+        "dimension": "Strategy & leadership",
+        "title": "External collaboration",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Map three potential knowledge or channel partners and agree one pilot engagement.",
+        "kpi": "Active partner pilots",
+        "owner": "Business development",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "P2",
+        "dimension": "People & capabilities",
+        "title": "Employee involvement",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Hold fortnightly improvement huddles and document decisions.",
+        "kpi": "Employee ideas implemented",
+        "owner": "Team leads",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "P3",
+        "dimension": "People & capabilities",
+        "title": "Change management",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Assign a change owner and track use and barriers during one rollout.",
+        "kpi": "Adoption among intended users",
+        "owner": "Change owner",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "R2",
+        "dimension": "Risk & sustainability",
+        "title": "Cybersecurity and data protection",
+        "rating": 1,
+        "priority": 3.125,
+        "action": "Review access permissions and test restoring a non-sensitive backup.",
+        "kpi": "Successful restore tests and access reviews",
+        "owner": "IT owner",
+        "effort": "Medium",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "C2",
+        "dimension": "Customer & market",
+        "title": "Market and competitive intelligence",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Create a segment and competitor matrix; validate one assumption with customer evidence.",
+        "kpi": "Validated segment assumptions",
+        "owner": "Marketing",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "C3",
+        "dimension": "Customer & market",
+        "title": "Customer outcomes",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Start a complaint and feedback log with response and closure targets.",
+        "kpi": "Complaints closed within target",
+        "owner": "Customer service",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "D1",
+        "dimension": "Digital & data",
+        "title": "Digital workflow adoption",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Map one repetitive workflow and pilot a low-cost digital alternative.",
+        "kpi": "Cycle time and data completeness",
+        "owner": "IT / operations",
+        "effort": "Medium",
+        "evidence_status": "reviewer_confirmed",
+        "requires_verification": false
+      },
+      {
+        "id": "F1",
+        "dimension": "Resources & finance",
+        "title": "Innovation resource planning",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Ring-fence a small innovation budget and review spend against milestones.",
+        "kpi": "Projects with budget and milestone review",
+        "owner": "Finance / leadership",
+        "effort": "Low",
+        "evidence_status": "reviewer_confirmed",
+        "requires_verification": false
+      },
+      {
+        "id": "F3",
+        "dimension": "Resources & finance",
+        "title": "Working capital readiness",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Create a rolling cash-flow forecast and flag major exposures.",
+        "kpi": "Forecast-to-actual cash variance",
+        "owner": "Finance",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "I1",
+        "dimension": "Innovation process",
+        "title": "Idea pipeline",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Create an idea register with value, feasibility and a decision owner.",
+        "kpi": "Ideas screened per review",
+        "owner": "Innovation lead",
+        "effort": "Low",
+        "evidence_status": "reviewer_confirmed",
+        "requires_verification": false
+      },
+      {
+        "id": "L1",
+        "dimension": "Strategy & leadership",
+        "title": "Innovation strategy",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Document two measurable innovation objectives and assign an accountable owner.",
+        "kpi": "Objectives with owner and target",
+        "owner": "Founder / leadership",
+        "effort": "Low",
+        "evidence_status": "reviewer_confirmed",
+        "requires_verification": false
+      },
+      {
+        "id": "L2",
+        "dimension": "Strategy & leadership",
+        "title": "Decision governance",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Introduce a monthly decision review and log reasons, owners and follow-up.",
+        "kpi": "Decisions with documented criteria",
+        "owner": "Leadership",
+        "effort": "Low",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "O2",
+        "dimension": "Operations & quality",
+        "title": "Productivity and maintenance",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Baseline downtime and introduce preventive maintenance for critical assets.",
+        "kpi": "Unplanned downtime hours",
+        "owner": "Operations",
+        "effort": "Medium",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "O3",
+        "dimension": "Operations & quality",
+        "title": "Delivery and supply chain",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Track on-time delivery and supplier defects; review critical supply risks.",
+        "kpi": "On-time delivery percentage",
+        "owner": "Procurement / operations",
+        "effort": "Medium",
+        "evidence_status": "self_reported",
+        "requires_verification": true
+      },
+      {
+        "id": "P1",
+        "dimension": "People & capabilities",
+        "title": "Skills and training",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Create a role-based skills matrix and close one priority gap.",
+        "kpi": "Staff meeting role competency",
+        "owner": "HR / leadership",
+        "effort": "Low",
+        "evidence_status": "reviewer_confirmed",
+        "requires_verification": false
+      },
+      {
+        "id": "R1",
+        "dimension": "Risk & sustainability",
+        "title": "Risk and continuity",
+        "rating": 2,
+        "priority": 2.0833,
+        "action": "Record material risks, owners and one mitigation per high-priority risk.",
+        "kpi": "High-priority risks with tested controls",
+        "owner": "Leadership / operations",
+        "effort": "Medium",
+        "evidence_status": "reviewer_confirmed",
+        "requires_verification": false
+      }
+    ],
+    "missing": [
+      {
+        "id": "R3",
+        "title": "Resource efficiency and safety",
+        "evidence_expected": "Energy bills, waste logs, safety audits, resource baseline, incident records"
+      }
+    ],
+    "evidence_gaps": [
+      {
+        "id": "L2",
+        "title": "Decision governance",
+        "status": "self_reported",
+        "evidence_expected": "Decision logs, approval matrix, review records, stage gates"
+      },
+      {
+        "id": "L3",
+        "title": "External collaboration",
+        "status": "self_reported",
+        "evidence_expected": "Partner agreements, incubator engagements, supplier collaboration, university links"
+      },
+      {
+        "id": "I2",
+        "title": "Experimentation",
+        "status": "self_reported",
+        "evidence_expected": "Prototype, experiment log, hypothesis, pilot results, acceptance criteria"
+      },
+      {
+        "id": "I3",
+        "title": "Commercialization readiness",
+        "status": "self_reported",
+        "evidence_expected": "Launch plan, unit economics, stage-gate, feasibility, pilot manufacturing, product roadmap"
+      },
+      {
+        "id": "C2",
+        "title": "Market and competitive intelligence",
+        "status": "self_reported",
+        "evidence_expected": "Segmentation, competitor analysis, market research, positioning"
+      },
+      {
+        "id": "C3",
+        "title": "Customer outcomes",
+        "status": "self_reported",
+        "evidence_expected": "Complaint register, retention metrics, survey scores, corrective actions"
+      },
+      {
+        "id": "D2",
+        "title": "Data quality and analytics",
+        "status": "self_reported",
+        "evidence_expected": "Data dictionary, dashboards, reconciliations, data owner, KPI report"
+      },
+      {
+        "id": "D3",
+        "title": "Automation and AI governance",
+        "status": "self_reported",
+        "evidence_expected": "Automation pilot, AI inventory, human review, risk register, test results"
+      },
+      {
+        "id": "O2",
+        "title": "Productivity and maintenance",
+        "status": "self_reported",
+        "evidence_expected": "Downtime logs, preventive maintenance, OEE, capacity utilization, calibration"
+      },
+      {
+        "id": "O3",
+        "title": "Delivery and supply chain",
+        "status": "self_reported",
+        "evidence_expected": "Supplier scorecards, inventory records, purchase logs, on-time delivery"
+      },
+      {
+        "id": "P2",
+        "title": "Employee involvement",
+        "status": "self_reported",
+        "evidence_expected": "Suggestion scheme, team huddles, improvement logs, participation records"
+      },
+      {
+        "id": "P3",
+        "title": "Change management",
+        "status": "self_reported",
+        "evidence_expected": "Change plan, rollout training, adoption metrics, feedback"
+      },
+      {
+        "id": "F2",
+        "title": "Investment evaluation",
+        "status": "self_reported",
+        "evidence_expected": "Business case, cost benefit analysis, payback assumptions, sensitivity analysis"
+      },
+      {
+        "id": "F3",
+        "title": "Working capital readiness",
+        "status": "self_reported",
+        "evidence_expected": "Cash forecast, receivables aging, inventory working capital, variance report"
+      },
+      {
+        "id": "R2",
+        "title": "Cybersecurity and data protection",
+        "status": "self_reported",
+        "evidence_expected": "Backup log, restore test, access review, security policy, incident drill"
+      }
+    ]
+  },
+  "scenario_comparison": {
+    "balanced": {
+      "score": 41.3,
+      "top_priorities": [
+        "D3",
+        "D2",
+        "F2",
+        "I2",
+        "I3"
+      ]
+    },
+    "market_growth": {
+      "score": 42.4,
+      "top_priorities": [
+        "I2",
+        "I3",
+        "L3",
+        "C2",
+        "C3"
+      ]
+    },
+    "operational_excellence": {
+      "score": 43.1,
+      "top_priorities": [
+        "D3",
+        "O2",
+        "O3",
+        "D2",
+        "D1"
+      ]
+    }
+  },
+  "limitations": [
+    "Not a validated psychometric instrument or industry benchmark.",
+    "Score reflects submitted ratings, not audited performance or financial return.",
+    "Reviewer-confirmed is an assessor assertion, not automated verification.",
+    "Missing-data bounds are logical extremes, not confidence intervals."
+  ]
+}

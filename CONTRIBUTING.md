@@ -1,0 +1,3 @@
+# Contributing
+
+Open an issue with a reproducible description and framework version. Do not attach private assessment exports or real company evidence. For code changes, run the unit/API tests and synthetic evaluation. For changes to measurement constructs, weights or thresholds, document the rationale, increment instrument version and validate against independently labeled examples. Keep synthetic and field evidence separate. Verify contribution rights and disclose AI-assisted changes when appropriate. This project is not associated with or endorsed by IIM Lucknow, the Government of India, OECD or the European Commission.

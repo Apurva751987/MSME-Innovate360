@@ -1,0 +1,219 @@
+{
+  "dataset": "Authored synthetic examples, not external or empirical data",
+  "positive_cases": 24,
+  "negative_cases": 4,
+  "top1_hits": 24,
+  "top3_hits": 24,
+  "negative_abstentions": 3,
+  "top1_rate": 1.0,
+  "top3_rate": 1.0,
+  "negative_abstention_rate": 0.75,
+  "details": [
+    {
+      "expected": "L1",
+      "text": "Annual innovation roadmap sets measurable business objectives and names a strategy owner",
+      "retrieved": [
+        "L1",
+        "F1",
+        "D2"
+      ]
+    },
+    {
+      "expected": "L2",
+      "text": "Management committee minutes show capital approvals and a decision log",
+      "retrieved": [
+        "L2",
+        "F3",
+        "P3"
+      ]
+    },
+    {
+      "expected": "L3",
+      "text": "Pilot knowledge partnership agreement with a technical university",
+      "retrieved": [
+        "L3",
+        "I2"
+      ]
+    },
+    {
+      "expected": "I1",
+      "text": "Staff submitted new ideas to an opportunity backlog for screening",
+      "retrieved": [
+        "I1"
+      ]
+    },
+    {
+      "expected": "I2",
+      "text": "A small prototype experiment tested a hypothesis against acceptance criteria",
+      "retrieved": [
+        "I2"
+      ]
+    },
+    {
+      "expected": "I3",
+      "text": "Pre-launch feasibility gate includes unit economics and pilot manufacturing",
+      "retrieved": [
+        "I3"
+      ]
+    },
+    {
+      "expected": "C1",
+      "text": "Interview transcripts describe an unmet need and customer journey pain points",
+      "retrieved": [
+        "C1"
+      ]
+    },
+    {
+      "expected": "C2",
+      "text": "Competitor comparison and target market segmentation informed positioning",
+      "retrieved": [
+        "C2"
+      ]
+    },
+    {
+      "expected": "C3",
+      "text": "Complaint register tracks closure times, satisfaction and retention",
+      "retrieved": [
+        "C3"
+      ]
+    },
+    {
+      "expected": "D1",
+      "text": "Inventory moved from paper to an ERP digital workflow",
+      "retrieved": [
+        "D1"
+      ]
+    },
+    {
+      "expected": "D2",
+      "text": "Data dictionary defines ownership and reconciliation rules for KPI reports",
+      "retrieved": [
+        "D2",
+        "R2"
+      ]
+    },
+    {
+      "expected": "D3",
+      "text": "AI automation pilot risk register records human approval and monitoring",
+      "retrieved": [
+        "D3",
+        "R1",
+        "L2"
+      ]
+    },
+    {
+      "expected": "O1",
+      "text": "Defect log and CAPA verified root cause correction against quality SOP",
+      "retrieved": [
+        "O1"
+      ]
+    },
+    {
+      "expected": "O2",
+      "text": "Equipment downtime and preventive maintenance schedule are tracked",
+      "retrieved": [
+        "O2"
+      ]
+    },
+    {
+      "expected": "O3",
+      "text": "Supplier scorecards evaluate on-time delivery and stock availability",
+      "retrieved": [
+        "O3"
+      ]
+    },
+    {
+      "expected": "P1",
+      "text": "Skills matrix identifies competency gaps and training plan",
+      "retrieved": [
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "expected": "P2",
+      "text": "Employee suggestion scheme logs staff ideas and huddle participation",
+      "retrieved": [
+        "P2",
+        "I1"
+      ]
+    },
+    {
+      "expected": "P3",
+      "text": "Change owner tracked adoption barriers following rollout training",
+      "retrieved": [
+        "P3",
+        "P1",
+        "D2"
+      ]
+    },
+    {
+      "expected": "F1",
+      "text": "Innovation budget sets milestone spend and project resource allocation",
+      "retrieved": [
+        "F1",
+        "L1"
+      ]
+    },
+    {
+      "expected": "F2",
+      "text": "Investment business case includes payback assumptions and sensitivity analysis",
+      "retrieved": [
+        "F2"
+      ]
+    },
+    {
+      "expected": "F3",
+      "text": "Rolling cash-flow forecast tracks receivables aging and cash variance",
+      "retrieved": [
+        "F3"
+      ]
+    },
+    {
+      "expected": "R1",
+      "text": "Continuity plan and risk register tested controls during incident response",
+      "retrieved": [
+        "R1",
+        "D3"
+      ]
+    },
+    {
+      "expected": "R2",
+      "text": "Access review and backup restore test recorded by security owner",
+      "retrieved": [
+        "R2",
+        "D3"
+      ]
+    },
+    {
+      "expected": "R3",
+      "text": "Safety audit tracks energy bills, waste generation and resource intensity",
+      "retrieved": [
+        "R3",
+        "F1"
+      ]
+    },
+    {
+      "expected": null,
+      "text": "A telescope observes a distant nebula and galactic photons",
+      "retrieved": []
+    },
+    {
+      "expected": null,
+      "text": "Poetry about clouds and a mountain landscape",
+      "retrieved": []
+    },
+    {
+      "expected": null,
+      "text": "A cookbook describes cinnamon icing on cupcakes",
+      "retrieved": []
+    },
+    {
+      "expected": null,
+      "text": "Football striker scores a penalty during a tournament",
+      "retrieved": [
+        "C3"
+      ]
+    }
+  ]
+}

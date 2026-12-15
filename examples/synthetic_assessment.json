@@ -1,0 +1,177 @@
+{
+  "enterprise": "SYNTHETIC - Sunrise Components",
+  "sector": "manufacturing",
+  "size": "small",
+  "scenario": "balanced",
+  "synthetic": true,
+  "answers": [
+    {
+      "id": "L1",
+      "score": 2,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-L1"
+    },
+    {
+      "id": "L2",
+      "score": 2,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "L3",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "I1",
+      "score": 2,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-I1"
+    },
+    {
+      "id": "I2",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "I3",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "C1",
+      "score": 3,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-C1"
+    },
+    {
+      "id": "C2",
+      "score": 2,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "C3",
+      "score": 2,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "D1",
+      "score": 2,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-D1"
+    },
+    {
+      "id": "D2",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "D3",
+      "score": 0,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "O1",
+      "score": 3,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-O1"
+    },
+    {
+      "id": "O2",
+      "score": 2,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "O3",
+      "score": 2,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "P1",
+      "score": 2,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-P1"
+    },
+    {
+      "id": "P2",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "P3",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "F1",
+      "score": 2,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-F1"
+    },
+    {
+      "id": "F2",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "F3",
+      "score": 2,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "R1",
+      "score": 2,
+      "evidence_status": "reviewer_confirmed",
+      "evidence": "Fictional evidence note",
+      "reference": "DEMO-R1"
+    },
+    {
+      "id": "R2",
+      "score": 1,
+      "evidence_status": "self_reported",
+      "evidence": "Fictional evidence note",
+      "reference": ""
+    },
+    {
+      "id": "R3",
+      "score": null,
+      "evidence_status": "not_reviewed",
+      "evidence": "",
+      "reference": ""
+    }
+  ]
+}

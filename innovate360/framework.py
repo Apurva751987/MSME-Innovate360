@@ -1,0 +1,71 @@
+"""Original assessment instrument; reference frameworks inform constructs, not scoring."""
+VERSION="I360-0.1"
+SOURCES={
+ "oslo":{"title":"OECD/Eurostat Oslo Manual 2018, chapter 5","url":"https://www.oecd.org/en/publications/oslo-manual-2018_9789264304604-en/full-report/component-11.html"},
+ "dma":{"title":"European Digital Innovation Hubs Digital Maturity Assessment framework","url":"https://european-digital-innovation-hubs.ec.europa.eu/system/files/2023-11/DMA_Framework_Guidelines_for_EDIHs.pdf"},
+ "zed":{"title":"Ministry of MSME, ZED scheme assessment parameters (2024 amendment)","url":"https://ramp.msme.gov.in/ramp/pdf-documents/scheme-guidelines/Amendment_ZED_guideline_2.0_17.9.2024.pdf"}
+}
+# Domain and equal within-domain weights; alternate scenarios are explicit policy choices.
+DOMAINS={
+ "leadership":"Strategy & leadership","innovation":"Innovation process","customer":"Customer & market",
+ "digital":"Digital & data","operations":"Operations & quality","people":"People & capabilities",
+ "finance":"Resources & finance","resilience":"Risk & sustainability"
+}
+SCENARIOS={
+ "balanced":{k:1/8 for k in DOMAINS},
+ "market_growth":{"leadership":.15,"innovation":.20,"customer":.20,"digital":.10,"operations":.10,"people":.10,"finance":.10,"resilience":.05},
+ "operational_excellence":{"leadership":.10,"innovation":.10,"customer":.10,"digital":.15,"operations":.25,"people":.10,"finance":.10,"resilience":.10},
+}
+def item(id,domain,title,question,anchors,evidence,action,kpi,owner,effort,refs):
+    return dict(id=id,domain=domain,title=title,question=question,anchors=anchors,evidence=evidence,action=action,kpi=kpi,owner=owner,effort=effort,refs=refs)
+ITEMS=[
+item("L1","leadership","Innovation strategy","How is innovation linked to business objectives?",
+["No stated direction","Informal priorities","Written goals and owner","Goals monitored with targets","Strategy revised using measured outcomes"],"Strategy, objectives, meeting minutes, innovation roadmap","Document two measurable innovation objectives and assign an accountable owner.","Objectives with owner and target","Founder / leadership","Low",["oslo","dma"]),
+item("L2","leadership","Decision governance","How are improvement and investment decisions made?",
+["No clear decision process","Founder decides ad hoc","Defined approval roles and criteria","Regular review of investments and outcomes","Decision process improved using retrospectives"],"Decision logs, approval matrix, review records, stage gates","Introduce a monthly decision review and log reasons, owners and follow-up.","Decisions with documented criteria","Leadership","Low",["oslo","zed"]),
+item("L3","leadership","External collaboration","How does the firm access external knowledge and partners?",
+["No external engagement","Occasional informal contacts","Mapped partners and defined collaboration goals","Active collaborations evaluated for outcomes","Partner portfolio reviewed and improved"],"Partner agreements, incubator engagements, supplier collaboration, university links","Map three potential knowledge or channel partners and agree one pilot engagement.","Active partner pilots","Business development","Low",["oslo"]),
+item("I1","innovation","Idea pipeline","How are ideas captured, screened and selected?",
+["No idea capture","Informal suggestions","Documented idea backlog and screening criteria","Prioritized pipeline reviewed regularly","Pipeline effectiveness tracked and improved"],"Idea register, opportunity backlog, screening scorecard","Create an idea register with value, feasibility and a decision owner.","Ideas screened per review","Innovation lead","Low",["oslo"]),
+item("I2","innovation","Experimentation","How are new products or processes tested before commitment?",
+["No testing before rollout","Occasional unstructured trials","Defined hypothesis, prototype and test plan","Pilot outcomes compared with acceptance criteria","Learning from pilots governs scale or stop decisions"],"Prototype, experiment log, hypothesis, pilot results, acceptance criteria","Run a bounded experiment with measurable acceptance criteria and record the learning.","Experiments with pre-defined success criteria","Product / process lead","Medium",["oslo"]),
+item("I3","innovation","Commercialization readiness","How are innovations taken from validated concept to delivery?",
+["No commercialization plan","Informal launch planning","Documented feasibility, costing and launch responsibilities","Pilot-to-launch gates with quality and customer feedback","Post-launch outcomes inform portfolio decisions"],"Launch plan, unit economics, stage-gate, feasibility, pilot manufacturing, product roadmap","Define a launch readiness checklist covering feasibility, costs, quality and customer acceptance.","Launch gates with supporting evidence","Product lead","Medium",["oslo","zed"]),
+item("C1","customer","Customer discovery","How are unmet needs identified and documented?",
+["No customer feedback collection","Anecdotal customer feedback","Structured interviews or surveys and documented themes","Findings inform product tests and priorities","Discovery repeated and outcomes tracked"],"Interview transcripts, survey results, journey maps, customer pain points","Interview target customers and code unmet needs before designing a solution.","Customer interviews with documented themes","Sales / product","Low",["oslo"]),
+item("C2","customer","Market and competitive intelligence","How does the firm assess market segments and competitors?",
+["No market assessment","Informal competitor awareness","Documented segmentation and competitor review","Market insights reviewed and linked to decisions","Market assumptions tested and updated from outcomes"],"Segmentation, competitor analysis, market research, positioning","Create a segment and competitor matrix; validate one assumption with customer evidence.","Validated segment assumptions","Marketing","Low",["oslo"]),
+item("C3","customer","Customer outcomes","How are satisfaction, retention and complaints measured?",
+["No systematic measurement","Occasional complaint handling","Customer outcome metrics and complaint process","Trends reviewed and corrective action tracked","Improvements evaluated using customer outcomes"],"Complaint register, retention metrics, survey scores, corrective actions","Start a complaint and feedback log with response and closure targets.","Complaints closed within target","Customer service","Low",["oslo","zed"]),
+item("D1","digital","Digital workflow adoption","How are digital tools used in core processes?",
+["Predominantly manual","Isolated spreadsheets or tools","Documented digital workflow in key process","Connected workflows with usage and quality metrics","Digital workflows optimized from measured benefits"],"ERP, CRM, digital workflow map, software usage, inventory records","Map one repetitive workflow and pilot a low-cost digital alternative.","Cycle time and data completeness","IT / operations","Medium",["dma"]),
+item("D2","digital","Data quality and analytics","How is business data managed and used?",
+["No reliable records","Fragmented spreadsheets","Defined data ownership and basic quality checks","Regular KPI reporting with documented data checks","Analytics outcomes reviewed and quality improved"],"Data dictionary, dashboards, reconciliations, data owner, KPI report","Assign data owners and add completeness and reconciliation checks to one KPI report.","Records passing data quality checks","Data owner","Low",["dma","oslo"]),
+item("D3","digital","Automation and AI governance","How are automation and AI use cases evaluated and controlled?",
+["No evaluation or controls","Informal automation ideas","Use-case inventory and risk review","Pilot tested with human oversight and monitoring","Benefit and risk reviews guide scaling or retirement"],"Automation pilot, AI inventory, human review, risk register, test results","Document one low-risk use case, baseline, evaluation metric and human approval step.","Use cases with evaluation and human approval","IT / leadership","Medium",["dma"]),
+item("O1","operations","Quality and process control","How are quality and process deviations managed?",
+["No defined quality process","Reactive defect correction","Defined process controls and defect records","Trends monitored with corrective action verification","Root-cause learning reduces recurring defects"],"SOPs, defect rates, CAPA, process records, root cause analysis","Define a defect log and investigate the highest-frequency cause.","Defect rate and repeat deviations","Quality lead","Medium",["zed"]),
+item("O2","operations","Productivity and maintenance","How is productivity and asset reliability improved?",
+["No operational measures","Informal monitoring","Baseline productivity and maintenance schedule","Downtime and productivity reviewed with actions","Measured continuous improvement sustained"],"Downtime logs, preventive maintenance, OEE, capacity utilization, calibration","Baseline downtime and introduce preventive maintenance for critical assets.","Unplanned downtime hours","Operations","Medium",["zed"]),
+item("O3","operations","Delivery and supply chain","How are suppliers, stock and delivery managed?",
+["No formal controls","Reactive purchasing","Defined supplier and inventory controls","Supplier quality and on-time delivery tracked","Supplier risks and performance improved systematically"],"Supplier scorecards, inventory records, purchase logs, on-time delivery","Track on-time delivery and supplier defects; review critical supply risks.","On-time delivery percentage","Procurement / operations","Medium",["zed"]),
+item("P1","people","Skills and training","How are skills gaps and learning needs managed?",
+["No skills assessment","Informal training","Skills matrix and training plan","Learning applied and effectiveness reviewed","Skills plans adapted to performance and future needs"],"Skills matrix, training records, competency assessment, training calendar","Create a role-based skills matrix and close one priority gap.","Staff meeting role competency","HR / leadership","Low",["oslo","dma","zed"]),
+item("P2","people","Employee involvement","How do employees contribute to improvement?",
+["No involvement mechanism","Informal suggestions","Regular improvement meetings and suggestion mechanism","Ideas tested with staff feedback and recognition","Participation and implemented ideas tracked"],"Suggestion scheme, team huddles, improvement logs, participation records","Hold fortnightly improvement huddles and document decisions.","Employee ideas implemented","Team leads","Low",["oslo","dma"]),
+item("P3","people","Change management","How are new tools or processes introduced?",
+["No change support","Ad hoc instructions","Named change owner, communication and training","Adoption and barriers monitored","Lessons from adoption improve future rollout"],"Change plan, rollout training, adoption metrics, feedback","Assign a change owner and track use and barriers during one rollout.","Adoption among intended users","Change owner","Low",["dma"]),
+item("F1","finance","Innovation resource planning","How are resources committed to innovation?",
+["No identifiable allocation","Ad hoc allocation","Budget and resource plan for priorities","Spend and milestones reviewed against plan","Portfolio reallocated using benefits and learning"],"Innovation budget, resource plan, milestone spend, project accounting","Ring-fence a small innovation budget and review spend against milestones.","Projects with budget and milestone review","Finance / leadership","Low",["oslo"]),
+item("F2","finance","Investment evaluation","How are new investments assessed before approval?",
+["No financial assessment","Informal cost estimates","Documented costs, expected benefits and assumptions","Scenarios and actual benefits reviewed","Investment assumptions improved from realized results"],"Business case, cost benefit analysis, payback assumptions, sensitivity analysis","Prepare a simple cost-benefit model with downside and upside assumptions.","Investments with reviewed business case","Finance","Low",["oslo","dma"]),
+item("F3","finance","Working capital readiness","How are cash and resource constraints monitored?",
+["No cash visibility","Occasional cash review","Rolling cash forecast and ownership","Forecast deviations reviewed and mitigated","Liquidity planning integrated into growth decisions"],"Cash forecast, receivables aging, inventory working capital, variance report","Create a rolling cash-flow forecast and flag major exposures.","Forecast-to-actual cash variance","Finance","Low",["oslo"]),
+item("R1","resilience","Risk and continuity","How are operational and business risks addressed?",
+["No risk identification","Informal awareness","Risk register and response owners","Controls tested and continuity plan reviewed","Risk outcomes and incident learning improve controls"],"Risk register, continuity plan, incident response, control testing","Record material risks, owners and one mitigation per high-priority risk.","High-priority risks with tested controls","Leadership / operations","Medium",["zed"]),
+item("R2","resilience","Cybersecurity and data protection","How are data access, backup and security managed?",
+["No defined safeguards","Basic informal safeguards","Access roles, backup and security procedures","Restore tests, access review and incident practice","Controls improved using test and incident outcomes"],"Backup log, restore test, access review, security policy, incident drill","Review access permissions and test restoring a non-sensitive backup.","Successful restore tests and access reviews","IT owner","Medium",["dma"]),
+item("R3","resilience","Resource efficiency and safety","How are energy, waste and workplace risks improved?",
+["No baseline or safety review","Informal monitoring","Resource and safety baseline with owners","Targets and corrective actions monitored","Outcome trends guide sustained improvements"],"Energy bills, waste logs, safety audits, resource baseline, incident records","Establish baseline energy, waste and workplace safety indicators appropriate to sector.","Resource intensity and corrective action closure","Operations / safety","Medium",["zed","dma"])
+]
+ITEM_BY_ID={i["id"]:i for i in ITEMS}
