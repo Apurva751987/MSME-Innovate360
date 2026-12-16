@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it as follows."
+title: "MSME Innovate360: An Explainable AI-Assisted Innovation Readiness Assessment and Strategic Decision-Support Framework for MSMEs"
+type: software
+authors:
+  - family-names: Joshi
+    given-names: Apurva
+version: "0.1.1"
+date-released: 2026-12-15
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25237581"
+    description: "Concept DOI identifying all versions."
+repository-code: "https://github.com/Apurva751987/MSME-Innovate360"
+url: "https://zenodo.org/records/25237582"
+license: MIT
+keywords:
+  - Innovation Management
+  - Design Thinking
+  - Entrepreneurial Leadership
+  - MSME
+  - Artificial Intelligence
+  - Design Science Research
+  - Decision Support Systems
