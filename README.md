@@ -38,7 +38,7 @@ The Docker image was successfully built through GitHub Actions. Container runtim
 ## What it does
 
 * Eight dimensions: strategy and leadership, innovation process, customer and market, digital and data, operations and quality, people and capabilities, resources and finance, risk and sustainability.
-* Twenty-four original, criterion-specific 0â€“4 maturity anchors; an explicit unknown rating distinct from zero.
+* Twenty-four original, criterion-specific 0-4 maturity anchors; an explicit unknown rating distinct from zero.
 * Equal-weight baseline and two alternative strategic weight profiles.
 * Observed-data readiness estimate, rating coverage, reviewer-confirmed coverage, missing-data bounds and unreviewed-data bounds.
 * Local TF-IDF vectorization and cosine similarity suggest criteria relevant to evidence excerpts. **Retrieval does not assign ratings, determine truth, or validate documentation.**
@@ -74,7 +74,7 @@ These deliberately authored diagnostic examples use vocabulary close to the inst
 
 ## Automated browser validation
 
-On 15 December 2026, the local project operator reported a successful Playwright 1.66.0 / Chromium run on Windows PowerShell 5.1 with Python 3.12.10, after correcting an initial mobile horizontal-overflow failure. The original assertion and test script were retained. The run covered desktop (1440 Ã— 1000), mobile (390 Ã— 844), all 24 criteria, the synthetic example (41.3/100 and 95.8% coverage), evidence matching, JSON download, stale-result prevention, recalculation and absence of uncaught page errors. See [browser test evidence](docs/BROWSER_VALIDATION.md).
+On 15 December 2026, the local project operator reported a successful Playwright 1.66.0 / Chromium run on Windows PowerShell 5.1 with Python 3.12.10, after correcting an initial mobile horizontal-overflow failure. The original assertion and test script were retained. The run covered desktop (1440 x 1000), mobile (390 x 844), all 24 criteria, the synthetic example (41.3/100 and 95.8% coverage), evidence matching, JSON download, stale-result prevention, recalculation and absence of uncaught page errors. See [browser test evidence](docs/BROWSER_VALIDATION.md).
 
 To reproduce on Windows, keep the Uvicorn server running in one terminal and run the following in a second terminal from the project root:
 
@@ -163,3 +163,4 @@ automated verification on 15 December 2026.
 [Launch MSME Innovate360](https://msme-innovate360.onrender.com)
 
 Public research prototype. Use synthetic data only.
+
