@@ -157,3 +157,9 @@ automated verification on 15 December 2026.
 
 
 
+
+## Live Interactive Demonstration
+
+[Launch MSME Innovate360](https://msme-innovate360.onrender.com)
+
+Public research prototype. Use synthetic data only.
